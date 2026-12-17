@@ -25,3 +25,7 @@ Edit the Markdown under content/blog/. Set draft: false only when ready. For mat
 The included workflow builds and tests the website, then deploys from main. In GitHub repository Settings → Pages → Build and deployment, choose GitHub Actions. The base URL is preconfigured for https://aullah9.github.io/. Push or merge the project into main, and check the Actions run.
 
 The blog has no published articles. Contact links and profile photo were sourced from the old site; education, role and qualifications were updated using the user's previously provided history. Confirm the CV, contact links, and licensure status before public release. No former template-author content is included in the rendered site.
+
+## Temporary branch-based publishing fallback
+
+The generated static site is also committed at the repository root with a .nojekyll marker, because GitHub Pages currently uses main / (root). After editing content, build with Hugo and synchronize public/ to the matching root output paths. Once Pages settings can be switched to GitHub Actions, the workflow will publish fresh output automatically. Do not remove the Hugo source directories.
