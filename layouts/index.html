@@ -1,0 +1,16 @@
+{{ partial "header.html" . }}
+<main>
+{{ .Content }}
+<h2>Recent posts</h2>
+{{ $posts := where .Site.RegularPages "Section" "blog" }}
+{{ if $posts }}
+<ul>
+{{ range first 5 $posts.ByDate.Reverse }}
+<li><span class="date">{{ .Date.Format "2006/01/02" }}</span> <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></li>
+{{ end }}
+</ul>
+{{ else }}
+<p>No posts published yet.</p>
+{{ end }}
+</main>
+{{ partial "footer.html" . }}

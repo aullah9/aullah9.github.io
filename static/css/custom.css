@@ -1,0 +1,13 @@
+.menu li { margin: 4px 2px; }
+.menu a:focus-visible, a:focus-visible { outline: 2px solid #333; outline-offset: 3px; }
+.portrait { float: right; width: 132px; height: auto; margin: 0 0 1em 1.5em; }
+main::after { content: ""; display: block; clear: both; }
+footer { margin-top: 2em; font-size: 90%; }
+@media (max-width: 480px) {
+  .portrait { width: 100px; margin-left: 1em; }
+}
+@media print {
+  nav, footer { display: none; }
+  body { max-width: none; }
+  .article-meta { background: none; }
+}
