@@ -16,6 +16,10 @@ My research interests lie at the intersection of structural engineering, computa
 
 [Google Scholar profile](https://scholar.google.com/citations?user=pEuzgjUAAAAJ&hl=en)
 
+- **[Numerical investigations on RC beam-column structures under collapse phenomenon—a simplified finite element approach](https://doi.org/10.1007/s41062-025-02000-2)**  
+  Aleem Ullah, Abdul Qadir Bhatti, Attiq Ur Rahman Dogar, Girum Urgessa and Muhammad Usman.  
+  *Innovative Infrastructure Solutions*, 10(6), Article 229, 2025.
+
 - **[Model Class and Parameter Selection for Bayesian Filtering with Application to a Modular Active Spring-Damper System: Round-Robin Challenge](https://link.springer.com/chapter/10.1007/978-3-031-68893-5_21)**  
   Aleem Ullah and Milad Roohi.  
   *Model Validation and Uncertainty Quantification, Vol. 3; IMAC 2024 Conference Proceedings*, 2025.
