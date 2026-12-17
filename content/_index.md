@@ -8,8 +8,10 @@ title: Home
 
 **Structural Engineer**
 
-I am a structural engineer based in Virginia, with experience in structural analysis, precast and prestressed concrete design, and design coordination. My academic background includes graduate studies at the University of Nebraska–Lincoln and KAIST.
+I am a structural engineer currently working at AG&E Associates in Virginia, specializing in precast and prestressed concrete design and structural analysis.
 
-I use this website to share practical engineering knowledge, numerical examples, and notes on structural mechanics and computational analysis.
+I hold master's degrees in Architectural Engineering (Structures) from the University of Nebraska–Lincoln and Structural Engineering from KAIST, along with a bachelor's degree in Civil Engineering from NUST.
 
-[About me](/about/) · [Curriculum vitae](/cv/) · [LinkedIn](https://www.linkedin.com/in/aleemu/)
+My interests include structural engineering practice, computational methods, engineering education and innovation.
+
+Through this website, I share technical knowledge, engineering insights and educational resources.

@@ -10,7 +10,7 @@ class Checker(HTMLParser):
         for key, value in attrs:
             if key in ('href', 'src') and value: self.links.append(value)
 
-for file in ('index.html','about/index.html','blog/index.html','cv/index.html','contact/index.html','blog/index.xml','css/style.css','css/fonts.css','img/aleem.jpg'):
+for file in ('index.html','research/index.html','teaching/index.html','innovation/index.html','outreach/index.html','blog/index.html','cv/index.html','contact/index.html','blog/index.xml','css/style.css','css/fonts.css','img/aleem.jpg'):
     assert (root/file).is_file(), file
 for file in root.rglob('*.html'):
     p = Checker(); p.feed(file.read_text())
@@ -20,4 +20,4 @@ for file in root.rglob('*.html'):
         dest = root/url.path.lstrip('/') if url.path.startswith('/') else file.parent/url.path
         if dest.is_dir(): dest /= 'index.html'
         assert dest.is_file(), (file.relative_to(root), link)
-print('All five pages, RSS, local links and assets verified.')
+print('All eight pages, RSS, local links and assets verified.')

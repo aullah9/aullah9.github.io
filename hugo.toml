@@ -12,22 +12,41 @@ enableRobotsTXT = true
   name = 'Home'
   url = '/'
   weight = 1
-[[menu.main]]
-  name = 'About'
-  url = '/about/'
-  weight = 2
-[[menu.main]]
-  name = 'Blog'
-  url = '/blog/'
-  weight = 3
+
 [[menu.main]]
   name = 'CV'
   url = '/cv/'
+  weight = 2
+
+[[menu.main]]
+  name = 'Research'
+  url = '/research/'
+  weight = 3
+
+[[menu.main]]
+  name = 'Teaching'
+  url = '/teaching/'
   weight = 4
+
+[[menu.main]]
+  name = 'Innovation'
+  url = '/innovation/'
+  weight = 5
+
+[[menu.main]]
+  name = 'Blog'
+  url = '/blog/'
+  weight = 6
+
+[[menu.main]]
+  name = 'Outreach'
+  url = '/outreach/'
+  weight = 7
+
 [[menu.main]]
   name = 'Contact'
   url = '/contact/'
-  weight = 5
+  weight = 8
 
 [markup.highlight]
   style = 'github'

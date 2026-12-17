@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home on Aleem Ullah</title><link>https://aullah9.github.io/</link><description>Recent content in Home on Aleem Ullah</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://aullah9.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Why Does Beam Span Matter So Much?</title><link>https://aullah9.github.io/blog/why-beam-span-matters/</link><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate><guid>https://aullah9.github.io/blog/why-beam-span-matters/</guid><description>&lt;p>Two beams can have the same material, cross-section and applied load, yet behave very differently simply because their spans are different.&lt;/p>
 &lt;p>Imagine a simply supported beam carrying a point load at midspan. What happens if we double the span without changing anything else?&lt;/p>
 &lt;p>&lt;img src="span-comparison.png" alt="Two simply supported beams with equal center point loads and different spans. The longer beam has eight times the midspan deflection.">&lt;/p>
-&lt;p>&lt;em>Figure 1. Comparison of deflected shapes under the same concentrated load. Deflections are exaggerated for clarity.&lt;/em>&lt;/p></description></item><item><title>About</title><link>https://aullah9.github.io/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://aullah9.github.io/about/</guid><description>&lt;p>I am a structural engineer with professional experience in the United States and Qatar. I currently work as a Precast Design Engineer at AG&amp;amp;E Associates in Virginia.&lt;/p>
-&lt;p>My background spans reinforced concrete, prestressed and precast concrete structures, steel design, structural analysis, and construction-stage coordination. Before joining AG&amp;amp;E, I worked in design and coordination roles in Qatar and pursued graduate studies in structural engineering.&lt;/p>
-&lt;p>I completed an M.S. in Architectural Engineering (Structures) at the University of Nebraska–Lincoln in 2025. I also hold an M.S. in Structural Engineering from KAIST and a B.E. in Civil Engineering from NUST.&lt;/p></description></item><item><title>Contact</title><link>https://aullah9.github.io/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://aullah9.github.io/contact/</guid><description>&lt;p>For professional inquiries or discussion about structural engineering and technical writing, you can connect with me through:&lt;/p>
+&lt;p>&lt;em>Figure 1. Comparison of deflected shapes under the same concentrated load. Deflections are exaggerated for clarity.&lt;/em>&lt;/p></description></item><item><title>Contact</title><link>https://aullah9.github.io/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://aullah9.github.io/contact/</guid><description>&lt;p>For professional inquiries, engineering discussions, teaching or outreach, please feel free to contact me.&lt;/p>
 &lt;ul>
-&lt;li>&lt;a href="https://www.linkedin.com/in/aleemu/">LinkedIn&lt;/a>&lt;/li>
+&lt;li>Email: &lt;a href="mailto:aleemullahpe@gmail.com">aleemullahpe@gmail.com&lt;/a>&lt;/li>
 &lt;li>&lt;a href="https://github.com/aullah9">GitHub&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://scholar.google.com/citations?user=pEuzgjUAAAAJ&amp;amp;hl=en">Google Scholar&lt;/a>&lt;/li>
-&lt;/ul></description></item><item><title>Curriculum Vitae</title><link>https://aullah9.github.io/cv/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://aullah9.github.io/cv/</guid><description>&lt;h2 id="professional-experience">Professional experience&lt;/h2>
+&lt;/ul></description></item><item><title>Curriculum Vitae</title><link>https://aullah9.github.io/cv/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://aullah9.github.io/cv/</guid><description>&lt;p>&lt;a href="https://www.linkedin.com/in/aleemu/">LinkedIn profile&lt;/a>&lt;/p>
+&lt;h2 id="professional-experience">Professional experience&lt;/h2>
 &lt;p>&lt;strong>AG&amp;amp;E Associates, PLLC&lt;/strong> — Precast Design Engineer&lt;br>
 Virginia, USA · July 2025–present&lt;/p>
 &lt;p>&lt;strong>QD-SBG Construction&lt;/strong> — Design Coordinator&lt;br>
@@ -23,4 +21,32 @@ June 2012–August 2013&lt;/p>
 &lt;p>&lt;strong>University of Nebraska–Lincoln&lt;/strong> — M.S., Architectural Engineering (Structures)&lt;br>
 2025&lt;/p>
 &lt;p>&lt;strong>Korea Advanced Institute of Science and Technology (KAIST)&lt;/strong> — M.S., Structural Engineering&lt;br>
-2013–2016&lt;/p></description></item></channel></rss>
+2013–2016&lt;/p></description></item><item><title>Innovation</title><link>https://aullah9.github.io/innovation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://aullah9.github.io/innovation/</guid><description>&lt;p>I am interested in exploring practical engineering tools and ideas that connect structural engineering with computation and technology.&lt;/p>
+&lt;p>Areas I plan to explore include design automation, open-source structural analysis tools, computational modeling and interactive engineering education resources. I will share projects and prototypes here as they develop.&lt;/p></description></item><item><title>Outreach</title><link>https://aullah9.github.io/outreach/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://aullah9.github.io/outreach/</guid><description>&lt;h2 id="education-for-all">Education for All&lt;/h2>
+&lt;p>Education can open doors to a better future. Yet financial hardship can prevent children from attending school, and some families have little choice but to rely on their children&amp;rsquo;s income.&lt;/p>
+&lt;p>My goal is to raise awareness about the importance of education and explore ways to help children from underprivileged families access learning opportunities. Over time, I hope to support or develop responsible initiatives that reduce financial barriers to education.&lt;/p></description></item><item><title>Research</title><link>https://aullah9.github.io/research/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://aullah9.github.io/research/</guid><description>&lt;p>My research interests lie at the intersection of structural engineering, computational mechanics and infrastructure resilience.&lt;/p>
+&lt;h2 id="research-interests">Research interests&lt;/h2>
+&lt;ul>
+&lt;li>Bridge resilience under natural hazards, particularly flooding and scour&lt;/li>
+&lt;li>Structural reliability, fragility analysis and risk assessment&lt;/li>
+&lt;li>Computational structural analysis and nonlinear finite element modeling&lt;/li>
+&lt;li>Structural health monitoring, system identification and uncertainty quantification&lt;/li>
+&lt;li>Precast and prestressed concrete structures&lt;/li>
+&lt;/ul>
+&lt;h2 id="publications">Publications&lt;/h2>
+&lt;p>&lt;a href="https://scholar.google.com/citations?user=pEuzgjUAAAAJ&amp;amp;hl=en">Google Scholar profile&lt;/a>&lt;/p>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;strong>&lt;a href="https://link.springer.com/chapter/10.1007/978-3-031-68893-5_21">Model Class and Parameter Selection for Bayesian Filtering with Application to a Modular Active Spring-Damper System: Round-Robin Challenge&lt;/a>&lt;/strong>&lt;br>
+Aleem Ullah and Milad Roohi.&lt;br>
+&lt;em>Model Validation and Uncertainty Quantification, Vol. 3; IMAC 2024 Conference Proceedings&lt;/em>, 2025.&lt;/p></description></item><item><title>Teaching</title><link>https://aullah9.github.io/teaching/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://aullah9.github.io/teaching/</guid><description>&lt;p>I enjoy sharing engineering knowledge through practical examples, sketches and clear explanations. At the University of Nebraska–Lincoln, I served as a teaching assistant for statics and steel design.&lt;/p>
+&lt;h2 id="precast-concrete-design-course">Precast concrete design course&lt;/h2>
+&lt;p>I am planning a series of lectures introducing precast and prestressed concrete design, from fundamental concepts to practical engineering applications.&lt;/p>
+&lt;p>Planned topics include:&lt;/p>
+&lt;ul>
+&lt;li>Fundamentals of precast and prestressed concrete&lt;/li>
+&lt;li>Structural behavior and design of precast members&lt;/li>
+&lt;li>Connections, load paths and detailing&lt;/li>
+&lt;li>Design examples and computational tools&lt;/li>
+&lt;/ul>
+&lt;p>YouTube lecture links will be added here as they become available.&lt;/p></description></item></channel></rss>

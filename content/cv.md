@@ -2,6 +2,8 @@
 title: Curriculum Vitae
 ---
 
+[LinkedIn profile](https://www.linkedin.com/in/aleemu/)
+
 ## Professional experience
 
 **AG&E Associates, PLLC** — Precast Design Engineer  
